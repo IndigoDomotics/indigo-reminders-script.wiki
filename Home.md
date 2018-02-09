@@ -57,6 +57,7 @@ AppleScript record.
 | due_date | date | optional | An AppleScript date object<sup>1</sup> to use as the due date. The default is no due date. |
 | notes | string | optional | This string will be inserted into the Notes field for the reminder.  |
 | priority_string | string | optional | The priority to set the reminder to. Possible values are: "none" (default), "high" "medium" "low". |
+
 <sup>1</sup> The py-applescript module will convert Python datetime objects to
 AppleScript date objects automatically.
 

@@ -9,7 +9,7 @@ module that makes calling AppleScript from a Python script very Pythonic.
 ### Usage
 
 Download the `Reminders.scpt` file from the repo and put it somewhere
-on your hard drive. See the example `reminders-test.py` file for examples
+on your hard drive. See the example [reminders-test.py](https://github.com/IndigoDomotics/indigo-reminders-script/blob/master/reminders-test.py) file for examples
 of how to load and call the script from Python, which includes any Indigo
 Python scripts.
 

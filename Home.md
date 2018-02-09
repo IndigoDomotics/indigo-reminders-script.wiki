@@ -6,6 +6,13 @@ Reminders App more easily scriptable from other languages. Specifically,
 it was designed to be used in conjunction with py-applescript, a Python
 module that makes calling AppleScript from a Python script very Pythonic.
 
+### Usage
+
+Download the `Reminders.scpt` file from the repo and put it somewhere
+on your hard drive. See the example `reminders-test.py` file for examples
+of how to load and call the script from Python, which includes any Indigo
+Python scripts.
+
 The script exposes the following handlers which can be called from Python
 via py-applescript (or from AppleScript, though that's probably only
 useful for testing).

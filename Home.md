@@ -8,10 +8,23 @@ module that makes calling AppleScript from a Python script very Pythonic.
 
 ### Usage
 
-Download the `Reminders.scpt` file from the repo and put it somewhere
-on your hard drive. See the example [reminders-test.py](https://github.com/IndigoDomotics/indigo-reminders-script/blob/master/reminders-test.py) file for examples
-of how to load and call the script from Python, which includes any Indigo
-Python scripts.
+Download the latest release from the releases link above. Once you've got
+it downloaded to your Mac, move the `Reminders.scpt` AppleScript file to
+some safe, permanent location. We recommend that you put them here:
+
+[INDIGO INSTALL DIR]/Scripts
+
+where [INDIGO INSTALL DIR] is equal to the appropriate installation directory
+for your version of Indigo. For Indigo 7, the install directory is:
+
+`/Library/Application Support/Perceptive Automation/Indigo 7`
+
+Then you can take a look at the `reminders-test.py`
+file that was also in the repo for examples of how to load and call the
+script. That script has logic at the top that will help guarantee that
+the script will always run from the right place even when you upgrade
+to a newer major version. That's why we recommend that you install it
+to the above location.
 
 The script exposes the following handlers which can be called from Python
 via py-applescript (or from AppleScript, though that's probably only

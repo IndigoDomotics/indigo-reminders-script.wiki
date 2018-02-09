@@ -8,7 +8,7 @@ module that makes calling AppleScript from a Python script very Pythonic.
 
 ### Usage
 
-Download the latest release from the releases link above. Once you've got
+Download the latest release from the releases tab in the repo. Once you've got
 it downloaded to your Mac, move the `Reminders.scpt` AppleScript file to
 some safe, permanent location. We recommend that you put them here:
 

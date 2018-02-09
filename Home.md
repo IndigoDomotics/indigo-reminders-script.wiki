@@ -26,6 +26,16 @@ the script will always run from the right place even when you upgrade
 to a newer major version. That's why we recommend that you install it
 to the above location.
 
+**Note**: when you add an Indigo Python script that runs this AppleScript,
+you will most likely get an authorization prompt the first time it runs.
+This is Apple's way of attempting to protect you from big bad nasty
+people and scripts. It will just stall if there's nobody there to
+click the button. To avoid any issues, you should run the script from
+the Mac Client at least once before deciding everything is just going
+to work. That will induce the prompt which you can then accept. It
+**_should never_** prompt you again, but of course as Apple tightens it's
+grip on everything you do on your Mac you never know...
+
 The script exposes the following handlers which can be called from Python
 via py-applescript (or from AppleScript, though that's probably only
 useful for testing).
